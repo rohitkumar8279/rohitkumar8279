@@ -1,35 +1,160 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="100%" role="img" aria-label="Academic Journey">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1576 451" width="100%" role="img" aria-label="Academic Journey">
 <defs>
-<filter id="cshadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity=".45"/></filter>
-<linearGradient id="pnl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#080B16"/></linearGradient><linearGradient id="stx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#7CC4FF"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient><linearGradient id="pbr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity=".38"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".07"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".38"/></linearGradient><pattern id="pdots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FC4FF" opacity=".05"/></pattern><linearGradient id="phl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".30"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<linearGradient id="acc0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
-<radialGradient id="ag0" cx="0" cy="0" r="1" gradientTransform="translate(40 40) scale(120)"><stop offset="0" stop-color="#22D3EE" stop-opacity=".22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".45" stop-color="#3B82F6"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+<linearGradient id="cardb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".55" stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<linearGradient id="pill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1FA2F5"/><stop offset="1" stop-color="#4F46E5"/></linearGradient>
+<linearGradient id="under" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".3" stop-color="#38BDF8"/><stop offset=".8" stop-color="#7C6BFF"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".15"/></linearGradient>
+<linearGradient id="cap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5EC8FF"/><stop offset="1" stop-color="#2B6BFF"/></linearGradient>
+<linearGradient id="bookTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#202C86"/><stop offset="1" stop-color="#4A46B4"/></linearGradient>
+<linearGradient id="bookSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93A3FF"/><stop offset="1" stop-color="#4E5CC4"/></linearGradient>
+<radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="translate(230 240) scale(430)"><stop offset="0" stop-color="#1E5BFF" stop-opacity=".30"/><stop offset="1" stop-color="#1E5BFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="translate(1320 340) scale(390)"><stop offset="0" stop-color="#7C3AED" stop-opacity=".26"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowC" cx="0" cy="0" r="1" gradientTransform="translate(400 254) scale(160)"><stop offset="0" stop-color="#22D3EE" stop-opacity=".28"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<clipPath id="panelClip"><rect x="4" y="4" width="1568" height="443" rx="30"/></clipPath>
+<clipPath id="cardClip"><rect x="305" y="128" width="1000" height="252" rx="26"/></clipPath>
 </defs>
-<style>
-    .card{opacity:0;animation:in 1s cubic-bezier(.34,1.56,.64,1) forwards}
-    .c0{animation-delay:.15s} .c1{animation-delay:.35s}
-    @keyframes in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
-    .acc{transform-origin:center;animation:bar 3.6s ease-in-out infinite}
-    @keyframes bar{0%,100%{opacity:.7}50%{opacity:1}}
-    .cap{transform-box:fill-box;transform-origin:center;animation:sway 4.5s ease-in-out infinite}
-    @keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
-    .ring{transform-box:fill-box;transform-origin:center;animation:sp 14s linear infinite;opacity:.5}
-    @keyframes sp{to{transform:rotate(360deg)}}
-    .stt{opacity:0;animation:stfu .8s cubic-bezier(.34,1.56,.64,1) .1s forwards}@keyframes stfu{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.stl{transform-origin:center;transform:scaleX(0);animation:stg 1s cubic-bezier(.16,1,.3,1) .35s forwards}@keyframes stg{to{transform:scaleX(1)}}
-    </style>
-<rect x="1.5" y="1.5" width="997" height="265" rx="26" fill="url(#pnl)"/><rect x="1.5" y="1.5" width="997" height="265" rx="26" fill="url(#pdots)"/><rect x="1.5" y="1.5" width="997" height="265" rx="26" fill="none" stroke="url(#pbr)" stroke-width="1.2"/><rect x="200" y="1.2" width="600" height="1.6" rx="1" fill="url(#phl)"/>
-<text class="stt" x="500.0" y="40" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="4" fill="#EAF1FF">ACADEMIC JOURNEY</text><rect class="stl" x="350.0" y="52" width="300" height="2.5" rx="2" fill="url(#stx)"/>
-<g transform="translate(0,58)">
-<g class="card c0">
-<rect x="250.0" y="20" width="500" height="150" rx="20" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.10)" stroke-width="1.2" filter="url(#cshadow)"/>
-<rect x="250.0" y="20" width="500" height="150" rx="20" fill="url(#ag0)"/>
-<rect class="acc" x="264.0" y="36" width="5" height="118" rx="3" fill="url(#acc0)"/>
-<circle class="ring" cx="320.0" cy="95.0" r="30" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-dasharray="6 7"/>
-<circle cx="320.0" cy="95.0" r="24" fill="rgba(255,255,255,.05)" stroke="#22D3EE" stroke-opacity=".5"/>
-<g transform="translate(306.0,81.0) scale(1.18)" fill="#22D3EE"><g class="cap"><path d="M11.7 2.1 1.6 6.4c-.5.2-.5.9 0 1.1l10.1 4.3c.2.1.4.1.6 0l8.1-3.4v4.9c-.6.3-1 .9-1 1.7 0 .6.3 1.1.7 1.5l-.9 2.7c-.1.3.1.6.4.6h1.6c.3 0 .5-.3.4-.6l-.9-2.7c.4-.4.7-.9.7-1.5 0-.6-.3-1.1-.7-1.5V7.6l1-.4c.5-.2.5-.9 0-1.1L12.3 2.1c-.2-.1-.4-.1-.6 0Z"/><path d="M5 11.2v3.1c0 1.6 3.1 2.9 7 2.9s7-1.3 7-2.9v-3.1l-6.6 2.8c-.3.1-.5.1-.8 0L5 11.2Z"/></g></g>
-<text x="366.0" y="73.0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#EAF1FF">Information Technology</text>
-<text x="366.0" y="99.0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.5" fill="#3B82F6">B.TECH + M.TECH</text>
-<text x="366.0" y="123.0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="500" fill="#9DB2DA">Web Development &amp; Machine Learning</text>
+
+<rect x="4" y="4" width="1568" height="443" rx="30" fill="#050914"/>
+<g clip-path="url(#panelClip)">
+  <rect x="4" y="4" width="1568" height="443" fill="url(#glowA)"/>
+  <rect x="4" y="4" width="1568" height="443" fill="url(#glowB)"/>
+
+  <!-- top-left wave bundle -->
+  <g stroke="#5B8CFF" fill="none" stroke-width="1.1">
+    <path d="M-60 18 C 130 56 250 128 330 148 C 420 170 470 126 560 130" stroke-opacity=".60"/>
+    <path d="M-60 34 C 135 72 255 142 335 162 C 425 184 475 140 565 144" stroke-opacity=".52"/>
+    <path d="M-60 50 C 140 88 260 156 340 176 C 430 198 480 154 570 158" stroke-opacity=".45"/>
+    <path d="M-60 66 C 145 104 265 170 345 190 C 435 212 485 168 575 172" stroke-opacity=".38"/>
+    <path d="M-60 82 C 150 120 270 184 350 204 C 440 226 490 182 580 186" stroke-opacity=".32"/>
+    <path d="M-60 98 C 155 136 275 198 355 218 C 445 240 495 196 585 200" stroke-opacity=".26"/>
+    <path d="M-60 114 C 160 152 280 212 360 232 C 450 254 500 210 590 214" stroke-opacity=".20"/>
+    <path d="M-60 130 C 165 168 285 226 365 246 C 455 268 505 224 595 228" stroke-opacity=".15"/>
+    <path d="M-60 146 C 170 184 290 240 370 260 C 460 282 510 238 600 242" stroke-opacity=".11"/>
+    <path d="M-60 162 C 175 200 295 254 375 274 C 465 296 515 252 605 256" stroke-opacity=".08"/>
+  </g>
+
+  <!-- bottom wave bundle -->
+  <g fill="none" stroke-width="1.2">
+    <path d="M-20 470 C 240 470 430 392 700 396 C 940 400 1080 438 1250 420 C 1390 406 1490 414 1600 436" stroke="#4F8CFF" stroke-opacity=".85"/>
+    <path d="M-20 480 C 240 480 430 404 700 408 C 940 412 1080 448 1250 430 C 1390 416 1490 424 1600 446" stroke="#5B8CFF" stroke-opacity=".75"/>
+    <path d="M-20 490 C 240 490 430 416 700 420 C 940 424 1080 458 1250 440 C 1390 426 1490 434 1600 456" stroke="#6D7CFF" stroke-opacity=".5"/>
+    <path d="M-20 500 C 240 500 430 428 700 432 C 940 436 1080 468 1250 450 C 1390 436 1490 444 1600 466" stroke="#8B5CF6" stroke-opacity=".4"/>
+    <path d="M-20 510 C 240 510 430 440 700 444 C 940 448 1080 478 1250 460 C 1390 446 1490 454 1600 476" stroke="#A855F7" stroke-opacity=".28"/>
+    <path d="M700 380 C 900 372 1040 400 1200 392 C 1320 386 1420 396 1560 420" stroke="#38BDF8" stroke-opacity=".65"/>
+  </g>
+
+  <!-- circuit top right -->
+  <g stroke="#4B7BE5" fill="none" stroke-width="1.6" opacity=".55">
+    <path d="M1420 30 L1420 70 L1460 70"/>
+    <path d="M1450 18 L1450 56 L1500 56 L1500 92"/>
+    <path d="M1380 52 L1410 52"/>
+  </g>
+  <g fill="#4B7BE5" opacity=".7">
+    <circle cx="1460" cy="70" r="4"/><circle cx="1500" cy="92" r="4"/><circle cx="1380" cy="52" r="3"/>
+  </g>
+
+  <!-- card -->
+  <rect x="305" y="128" width="1000" height="252" rx="26" fill="#0D2450" fill-opacity=".72"/>
+  <rect x="305" y="128" width="1000" height="252" rx="26" fill="url(#glowC)" fill-opacity=".55"/>
+
+  <!-- building line art (clipped to card) -->
+  <g clip-path="url(#cardClip)">
+    <g stroke="#8FA8FF" fill="none" stroke-width="1.8" opacity=".66" stroke-linejoin="round" stroke-linecap="round" transform="translate(46 0)">
+      <!-- left wing -->
+      <path d="M1050 356 L1050 292 L1150 276 L1150 356"/>
+      <path d="M1050 292 L1150 276"/>
+      <!-- right wing -->
+      <path d="M1190 356 L1190 284 L1300 272 L1300 356"/>
+      <path d="M1190 284 L1300 272"/>
+      <!-- central tower -->
+      <path d="M1150 276 L1150 232 L1190 226 L1190 284"/>
+      <path d="M1156 232 L1156 206 L1184 200 L1184 226"/>
+      <path d="M1156 206 L1170 196 L1184 200"/>
+      <path d="M1170 196 L1170 172"/>
+      <path d="M1170 172 L1198 180 L1170 188 Z"/>
+      <!-- clock -->
+      <circle cx="1170" cy="216" r="7"/>
+      <!-- entrance -->
+      <path d="M1152 356 L1152 322 L1188 322 L1188 356"/>
+      <path d="M1160 322 L1160 356 M1180 322 L1180 356"/>
+      <!-- windows left wing -->
+      <path d="M1062 306 L1074 304 L1074 316 L1062 318 Z M1082 303 L1094 301 L1094 313 L1082 315 Z M1102 300 L1114 298 L1114 310 L1102 312 Z M1122 297 L1134 295 L1134 307 L1122 309 Z"/>
+      <path d="M1062 328 L1074 326 L1074 338 L1062 340 Z M1082 325 L1094 323 L1094 335 L1082 337 Z M1102 322 L1114 320 L1114 332 L1102 334 Z M1122 319 L1134 317 L1134 329 L1122 331 Z"/>
+      <!-- windows right wing -->
+      <path d="M1202 296 L1216 294 L1216 308 L1202 310 Z M1226 293 L1240 291 L1240 305 L1226 307 Z M1250 290 L1264 288 L1264 302 L1250 304 Z M1274 287 L1288 285 L1288 299 L1274 301 Z"/>
+      <path d="M1202 320 L1216 318 L1216 332 L1202 334 Z M1226 317 L1240 315 L1240 329 L1226 331 Z M1250 314 L1264 312 L1264 326 L1250 328 Z M1274 311 L1288 309 L1288 323 L1274 325 Z"/>
+      <!-- ground line -->
+      <path d="M1076 356 L1366 356" opacity=".45"/>
+    </g>
+    <!-- bushes -->
+    <g fill="#8FA8FF" opacity=".12" transform="translate(46 0)">
+      <circle cx="1210" cy="352" r="24"/><circle cx="1244" cy="356" r="20"/><circle cx="1276" cy="352" r="18"/><circle cx="1190" cy="358" r="16"/>
+    </g>
+  </g>
+  <rect x="305" y="128" width="1000" height="252" rx="26" fill="none" stroke="url(#cardb)" stroke-width="2.2"/>
+
+  <!-- medallion -->
+  <circle cx="392" cy="254" r="74" fill="none" stroke="#3B9DF8" stroke-width="2.2" stroke-dasharray="16 14" opacity=".85"/>
+  <path d="M392 180 A 74 74 0 0 0 318 254" fill="none" stroke="#7DD3FC" stroke-width="3.4" opacity=".95"/>
+  <circle cx="392" cy="254" r="60" fill="none" stroke="#38BDF8" stroke-width="1.4" opacity=".45"/>
+  <g fill="url(#cap)" transform="translate(392 254)">
+    <path d="M0 -30 L 44 -12 L 0 6 L -44 -12 Z"/>
+    <path d="M-26 -4 L -26 18 C -26 26 -12 32 0 32 C 12 32 26 26 26 18 L 26 -4 L 0 6 Z"/>
+    <path d="M40 -8 L 40 22 L 46 22 L 46 -8 Z"/>
+    <circle cx="43" cy="26" r="6"/>
+  </g>
+  <line x1="497" y1="196" x2="497" y2="312" stroke="#3B82F6" stroke-width="2" opacity=".65"/>
+
+  <!-- texts -->
+  <text x="527" y="220" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="48" font-weight="800" fill="#F4F8FF">Information Technology</text>
+  <rect x="527" y="238" width="316" height="46" rx="23" fill="url(#pill)"/>
+  <text x="553" y="270" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" font-weight="800" letter-spacing="1.6" fill="#FFFFFF">B.TECH + M.TECH</text>
+  <g transform="translate(527 300)" stroke="#9CC0F0" fill="none" stroke-width="2.2" stroke-linejoin="round">
+    <rect x="0" y="0" width="38" height="30" rx="5"/>
+    <path d="M14 8 L7 15 L14 22"/>
+    <path d="M24 8 L31 15 L24 22"/>
+    <path d="M-6 36 L44 36"/>
+  </g>
+  <text x="585" y="325" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="600" fill="#A9C6EA">Web Development &amp; Machine Learning</text>
+
+  <!-- title + laurels -->
+  <text x="788" y="78" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="5" fill="#EEF4FF">ACADEMIC JOURNEY</text>
+  <rect x="598" y="94" width="384" height="4" rx="2" fill="url(#under)"/>
+  <g>
+  <g transform="translate(452 30)">
+    <path d="M6 66 Q0 30 40 2" fill="none" stroke="#4E7BE8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M5.6 63.1 Q14.5 63.4 19.7 50.4 Q6.3 54.2 5.6 63.1 Z M5.3 54.7 Q4.2 46.2 -8.8 43.9 Q-3.2 55.8 5.3 54.7 Z M6.2 46.5 Q13.8 49.6 21.3 39.8 Q9.0 38.8 6.2 46.5 Z M8.6 38.5 Q10.4 31.0 0.0 25.9 Q0.9 37.4 8.6 38.5 Z M12.2 30.7 Q17.5 35.8 26.1 29.3 Q16.3 24.7 12.2 30.7 Z M17.2 23.2 Q21.1 17.4 13.3 11.1 Q10.7 20.7 17.2 23.2 Z M23.4 15.9 Q26.5 21.7 34.8 17.6 Q28.1 11.3 23.4 15.9 Z M31.1 8.8 Q35.9 5.0 30.2 -1.3 Q25.6 5.8 31.1 8.8 Z" fill="#6E9BFF"/>
+  </g>
+  <g transform="translate(1114 30) scale(-1,1)">
+    <path d="M6 66 Q0 30 40 2" fill="none" stroke="#4E7BE8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M5.6 63.1 Q14.5 63.4 19.7 50.4 Q6.3 54.2 5.6 63.1 Z M5.3 54.7 Q4.2 46.2 -8.8 43.9 Q-3.2 55.8 5.3 54.7 Z M6.2 46.5 Q13.8 49.6 21.3 39.8 Q9.0 38.8 6.2 46.5 Z M8.6 38.5 Q10.4 31.0 0.0 25.9 Q0.9 37.4 8.6 38.5 Z M12.2 30.7 Q17.5 35.8 26.1 29.3 Q16.3 24.7 12.2 30.7 Z M17.2 23.2 Q21.1 17.4 13.3 11.1 Q10.7 20.7 17.2 23.2 Z M23.4 15.9 Q26.5 21.7 34.8 17.6 Q28.1 11.3 23.4 15.9 Z M31.1 8.8 Q35.9 5.0 30.2 -1.3 Q25.6 5.8 31.1 8.8 Z" fill="#6E9BFF"/>
+  </g>
+  </g>
+
+  <!-- books -->
+  <g transform="translate(66 292)">
+    <g>
+      <path d="M0 26 L 152 2 L 262 20 L 110 44 Z" fill="url(#bookTop)" stroke="#A6B6FF" stroke-width="1.5"/>
+      <path d="M110 44 L 262 20 L 262 42 L 110 66 Z" fill="url(#bookSide)" stroke="#A6B6FF" stroke-width="1.5"/>
+      <path d="M0 26 L 110 44 L 110 66 L 0 48 Z" fill="#2A3894" stroke="#A6B6FF" stroke-width="1.5"/>
+      <path d="M116 49 L 256 27 M116 54 L 256 32 M116 59 L 256 37" stroke="#D6DEFF" stroke-width="1" opacity=".45"/>
+    </g>
+    <g transform="translate(-14 -34)">
+      <path d="M0 22 L 138 0 L 240 17 L 102 39 Z" fill="url(#bookTop)" stroke="#A6B6FF" stroke-width="1.5"/>
+      <path d="M102 39 L 240 17 L 240 36 L 102 58 Z" fill="url(#bookSide)" stroke="#A6B6FF" stroke-width="1.5"/>
+      <path d="M0 22 L 102 39 L 102 58 L 0 41 Z" fill="#2A3894" stroke="#A6B6FF" stroke-width="1.5"/>
+      <path d="M108 44 L 234 24 M108 49 L 234 29 M108 54 L 234 34" stroke="#D6DEFF" stroke-width="1" opacity=".45"/>
+    </g>
+  </g>
+
+  <!-- laptop -->
+  <g transform="translate(1330 252)">
+    <path d="M20 0 L 190 6 L 176 116 L 8 110 Z" fill="#0A1230" stroke="#4F8CFF" stroke-width="2.6"/>
+    <path d="M28 10 L 182 16 L 170 106 L 18 100 Z" fill="#111C3E" stroke="#3B82F6" stroke-width="1.1" opacity=".85"/>
+    <text x="98" y="72" text-anchor="middle" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#6EA8FF">&lt;/&gt;</text>
+    <path d="M2 110 L 198 118 L 210 138 L -10 130 Z" fill="#16224A" stroke="#4F8CFF" stroke-width="2"/>
+    <path d="M56 118 L 146 122 L 148 130 L 54 126 Z" fill="#2B3E78"/>
+  </g>
 </g>
-</g>
+<rect x="4" y="4" width="1568" height="443" rx="30" fill="none" stroke="url(#border)" stroke-width="3"/>
 </svg>
